@@ -2,15 +2,15 @@
   "function_structure": [
     {
       "filename": "系统功能结构图",
-      "title": "智能照护记录与存证系统",
+      "title": "校园二手书交易管理系统",
       "width": 1600,
       "height": 750,
       "modules": [
-        ["长者档案", ["入住登记", "健康评估", "家属联络"]],
-        ["照护计划", ["计划制定", "任务排程", "执行记录"]],
-        ["体征监测", ["数据采集", "异常提醒", "趋势查看"]],
-        ["用药管理", ["医嘱接收", "协助服药", "用药核销"]],
-        ["事故存证", ["快照冻结", "哈希固化", "报表导出"]]
+        ["用户中心", ["注册登录", "实名认证", "信用评价"]],
+        ["图书发布", ["图书登记", "图片上传", "定价上架"]],
+        ["交易订单", ["下单购买", "在线支付", "订单跟踪"]],
+        ["物流配送", ["自提点管理", "配送分配", "签收确认"]],
+        ["后台管理", ["审核下架", "纠纷处理", "数据统计"]]
       ]
     }
   ],
@@ -20,37 +20,37 @@
       "width": 1200,
       "height": 840,
       "entities": {
-        "elder": {"name": "长者", "cx": 200, "cy": 160, "w": 150, "h": 56},
-        "plan": {"name": "照护计划", "cx": 600, "cy": 160, "w": 160, "h": 56},
-        "staff": {"name": "护理员", "cx": 1000, "cy": 160, "w": 150, "h": 56},
-        "bed": {"name": "床位", "cx": 200, "cy": 700, "w": 150, "h": 56},
-        "record": {"name": "照护记录", "cx": 600, "cy": 700, "w": 160, "h": 56},
-        "vital": {"name": "体征数据", "cx": 1000, "cy": 700, "w": 160, "h": 56}
+        "user": {"name": "用户", "cx": 200, "cy": 160, "w": 150, "h": 56},
+        "book": {"name": "图书", "cx": 600, "cy": 160, "w": 160, "h": 56},
+        "category": {"name": "分类", "cx": 1000, "cy": 160, "w": 150, "h": 56},
+        "address": {"name": "收货地址", "cx": 200, "cy": 700, "w": 160, "h": 56},
+        "order": {"name": "订单", "cx": 600, "cy": 700, "w": 160, "h": 56},
+        "item": {"name": "订单明细", "cx": 1000, "cy": 700, "w": 160, "h": 56}
       },
       "relations": {
-        "r_make": {
-          "name": "制定", "cx": 400, "cy": 160, "rw": 62, "rh": 34,
-          "links": [{"entity": "elder", "card": "1"}, {"entity": "plan", "card": "n"}]
+        "r_publish": {
+          "name": "发布", "cx": 400, "cy": 160, "rw": 62, "rh": 34,
+          "links": [{"entity": "user", "card": "1"}, {"entity": "book", "card": "n"}]
         },
-        "r_charge": {
-          "name": "负责", "cx": 800, "cy": 160, "rw": 62, "rh": 34,
-          "links": [{"entity": "plan", "card": "n"}, {"entity": "staff", "card": "1"}]
+        "r_belong": {
+          "name": "归属", "cx": 800, "cy": 160, "rw": 62, "rh": 34,
+          "links": [{"entity": "book", "card": "n"}, {"entity": "category", "card": "1"}]
         },
-        "r_occupy": {
-          "name": "占用", "cx": 200, "cy": 430, "rw": 62, "rh": 34,
-          "links": [{"entity": "elder", "card": "1"}, {"entity": "bed", "card": "1"}]
+        "r_bind": {
+          "name": "绑定", "cx": 200, "cy": 430, "rw": 62, "rh": 34,
+          "links": [{"entity": "user", "card": "1"}, {"entity": "address", "card": "n"}]
         },
-        "r_exec": {
-          "name": "执行", "cx": 600, "cy": 430, "rw": 62, "rh": 34,
-          "links": [{"entity": "plan", "card": "1"}, {"entity": "record", "card": "n"}]
+        "r_order": {
+          "name": "生成", "cx": 600, "cy": 430, "rw": 62, "rh": 34,
+          "links": [{"entity": "user", "card": "1"}, {"entity": "order", "card": "n"}]
         },
-        "r_measure": {
-          "name": "测量", "cx": 1000, "cy": 430, "rw": 62, "rh": 34,
-          "links": [{"entity": "staff", "card": "1"}, {"entity": "vital", "card": "n"}]
+        "r_item": {
+          "name": "对应", "cx": 1000, "cy": 430, "rw": 62, "rh": 34,
+          "links": [{"entity": "book", "card": "1"}, {"entity": "item", "card": "n"}]
         },
-        "r_collect": {
-          "name": "采集", "cx": 800, "cy": 700, "rw": 62, "rh": 34,
-          "links": [{"entity": "record", "card": "n"}, {"entity": "vital", "card": "1"}]
+        "r_contain": {
+          "name": "包含", "cx": 800, "cy": 700, "rw": 62, "rh": 34,
+          "links": [{"entity": "order", "card": "1"}, {"entity": "item", "card": "n"}]
         }
       }
     }

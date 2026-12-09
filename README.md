@@ -86,10 +86,10 @@ python scripts/render_se_diagrams.py --spec examples/demo-spec.json --out output
   "function_structure": [
     {
       "filename": "系统功能结构图",
-      "title": "智能照护记录与存证系统",
+      "title": "校园二手书交易管理系统",
       "modules": [
-        ["长者档案", ["入住登记", "健康评估", "家属联络"]],
-        ["照护计划", ["计划制定", "任务排程", "执行记录"]]
+        ["用户中心", ["注册登录", "实名认证", "信用评价"]],
+        ["交易订单", ["下单购买", "在线支付", "订单跟踪"]]
       ]
     }
   ],
@@ -99,12 +99,12 @@ python scripts/render_se_diagrams.py --spec examples/demo-spec.json --out output
       "width": 1200,
       "height": 840,
       "entities": {
-        "elder": {"name": "长者", "cx": 200, "cy": 160, "w": 150, "h": 56}
+        "user": {"name": "用户", "cx": 200, "cy": 160, "w": 150, "h": 56}
       },
       "relations": {
-        "r_make": {
-          "name": "制定", "cx": 400, "cy": 160, "rw": 62, "rh": 34,
-          "links": [{"entity": "elder", "card": "1"}]
+        "r_order": {
+          "name": "生成", "cx": 400, "cy": 160, "rw": 62, "rh": 34,
+          "links": [{"entity": "user", "card": "1"}]
         }
       }
     }

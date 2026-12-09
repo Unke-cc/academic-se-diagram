@@ -9,77 +9,77 @@
 </style>
 <rect width="1084" height="750" fill="#FFFFFF"/>
 <rect class="box" x="322" y="30" width="440" height="52"/>
-<text class="root-text" x="542" y="63">智能照护记录与存证系统</text>
+<text class="root-text" x="542" y="63">校园二手书交易管理系统</text>
 <line class="line" x1="542" y1="82" x2="542" y2="105"/>
 <line class="line" x1="126" y1="105" x2="958" y2="105"/>
 <line class="line" x1="126" y1="105" x2="126" y2="138"/>
 <rect class="box" x="99" y="138" width="54" height="160"/>
-<text class="mod-text"><tspan x="126" y="191">长</tspan><tspan x="126" y="213">者</tspan><tspan x="126" y="235">档</tspan><tspan x="126" y="257">案</tspan></text>
+<text class="mod-text"><tspan x="126" y="191">用</tspan><tspan x="126" y="213">户</tspan><tspan x="126" y="235">中</tspan><tspan x="126" y="257">心</tspan></text>
 <line class="line" x1="126" y1="298" x2="126" y2="345"/>
 <line class="line" x1="64" y1="345" x2="188" y2="345"/>
 <line class="line" x1="64" y1="345" x2="64" y2="390"/>
 <rect class="box" x="40" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="64" y="495">入</tspan><tspan x="64" y="515">住</tspan><tspan x="64" y="535">登</tspan><tspan x="64" y="555">记</tspan></text>
+<text class="sub-text"><tspan x="64" y="495">注</tspan><tspan x="64" y="515">册</tspan><tspan x="64" y="535">登</tspan><tspan x="64" y="555">录</tspan></text>
 <line class="line" x1="126" y1="345" x2="126" y2="390"/>
 <rect class="box" x="102" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="126" y="495">健</tspan><tspan x="126" y="515">康</tspan><tspan x="126" y="535">评</tspan><tspan x="126" y="555">估</tspan></text>
+<text class="sub-text"><tspan x="126" y="495">实</tspan><tspan x="126" y="515">名</tspan><tspan x="126" y="535">认</tspan><tspan x="126" y="555">证</tspan></text>
 <line class="line" x1="188" y1="345" x2="188" y2="390"/>
 <rect class="box" x="164" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="188" y="495">家</tspan><tspan x="188" y="515">属</tspan><tspan x="188" y="535">联</tspan><tspan x="188" y="555">络</tspan></text>
+<text class="sub-text"><tspan x="188" y="495">信</tspan><tspan x="188" y="515">用</tspan><tspan x="188" y="535">评</tspan><tspan x="188" y="555">价</tspan></text>
 <line class="line" x1="334" y1="105" x2="334" y2="138"/>
 <rect class="box" x="307" y="138" width="54" height="160"/>
-<text class="mod-text"><tspan x="334" y="191">照</tspan><tspan x="334" y="213">护</tspan><tspan x="334" y="235">计</tspan><tspan x="334" y="257">划</tspan></text>
+<text class="mod-text"><tspan x="334" y="191">图</tspan><tspan x="334" y="213">书</tspan><tspan x="334" y="235">发</tspan><tspan x="334" y="257">布</tspan></text>
 <line class="line" x1="334" y1="298" x2="334" y2="345"/>
 <line class="line" x1="272" y1="345" x2="396" y2="345"/>
 <line class="line" x1="272" y1="345" x2="272" y2="390"/>
 <rect class="box" x="248" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="272" y="495">计</tspan><tspan x="272" y="515">划</tspan><tspan x="272" y="535">制</tspan><tspan x="272" y="555">定</tspan></text>
+<text class="sub-text"><tspan x="272" y="495">图</tspan><tspan x="272" y="515">书</tspan><tspan x="272" y="535">登</tspan><tspan x="272" y="555">记</tspan></text>
 <line class="line" x1="334" y1="345" x2="334" y2="390"/>
 <rect class="box" x="310" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="334" y="495">任</tspan><tspan x="334" y="515">务</tspan><tspan x="334" y="535">排</tspan><tspan x="334" y="555">程</tspan></text>
+<text class="sub-text"><tspan x="334" y="495">图</tspan><tspan x="334" y="515">片</tspan><tspan x="334" y="535">上</tspan><tspan x="334" y="555">传</tspan></text>
 <line class="line" x1="396" y1="345" x2="396" y2="390"/>
 <rect class="box" x="372" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="396" y="495">执</tspan><tspan x="396" y="515">行</tspan><tspan x="396" y="535">记</tspan><tspan x="396" y="555">录</tspan></text>
+<text class="sub-text"><tspan x="396" y="495">定</tspan><tspan x="396" y="515">价</tspan><tspan x="396" y="535">上</tspan><tspan x="396" y="555">架</tspan></text>
 <line class="line" x1="542" y1="105" x2="542" y2="138"/>
 <rect class="box" x="515" y="138" width="54" height="160"/>
-<text class="mod-text"><tspan x="542" y="191">体</tspan><tspan x="542" y="213">征</tspan><tspan x="542" y="235">监</tspan><tspan x="542" y="257">测</tspan></text>
+<text class="mod-text"><tspan x="542" y="191">交</tspan><tspan x="542" y="213">易</tspan><tspan x="542" y="235">订</tspan><tspan x="542" y="257">单</tspan></text>
 <line class="line" x1="542" y1="298" x2="542" y2="345"/>
 <line class="line" x1="480" y1="345" x2="604" y2="345"/>
 <line class="line" x1="480" y1="345" x2="480" y2="390"/>
 <rect class="box" x="456" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="480" y="495">数</tspan><tspan x="480" y="515">据</tspan><tspan x="480" y="535">采</tspan><tspan x="480" y="555">集</tspan></text>
+<text class="sub-text"><tspan x="480" y="495">下</tspan><tspan x="480" y="515">单</tspan><tspan x="480" y="535">购</tspan><tspan x="480" y="555">买</tspan></text>
 <line class="line" x1="542" y1="345" x2="542" y2="390"/>
 <rect class="box" x="518" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="542" y="495">异</tspan><tspan x="542" y="515">常</tspan><tspan x="542" y="535">提</tspan><tspan x="542" y="555">醒</tspan></text>
+<text class="sub-text"><tspan x="542" y="495">在</tspan><tspan x="542" y="515">线</tspan><tspan x="542" y="535">支</tspan><tspan x="542" y="555">付</tspan></text>
 <line class="line" x1="604" y1="345" x2="604" y2="390"/>
 <rect class="box" x="580" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="604" y="495">趋</tspan><tspan x="604" y="515">势</tspan><tspan x="604" y="535">查</tspan><tspan x="604" y="555">看</tspan></text>
+<text class="sub-text"><tspan x="604" y="495">订</tspan><tspan x="604" y="515">单</tspan><tspan x="604" y="535">跟</tspan><tspan x="604" y="555">踪</tspan></text>
 <line class="line" x1="750" y1="105" x2="750" y2="138"/>
 <rect class="box" x="723" y="138" width="54" height="160"/>
-<text class="mod-text"><tspan x="750" y="191">用</tspan><tspan x="750" y="213">药</tspan><tspan x="750" y="235">管</tspan><tspan x="750" y="257">理</tspan></text>
+<text class="mod-text"><tspan x="750" y="191">物</tspan><tspan x="750" y="213">流</tspan><tspan x="750" y="235">配</tspan><tspan x="750" y="257">送</tspan></text>
 <line class="line" x1="750" y1="298" x2="750" y2="345"/>
 <line class="line" x1="688" y1="345" x2="812" y2="345"/>
 <line class="line" x1="688" y1="345" x2="688" y2="390"/>
 <rect class="box" x="664" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="688" y="495">医</tspan><tspan x="688" y="515">嘱</tspan><tspan x="688" y="535">接</tspan><tspan x="688" y="555">收</tspan></text>
+<text class="sub-text"><tspan x="688" y="485">自</tspan><tspan x="688" y="505">提</tspan><tspan x="688" y="525">点</tspan><tspan x="688" y="545">管</tspan><tspan x="688" y="565">理</tspan></text>
 <line class="line" x1="750" y1="345" x2="750" y2="390"/>
 <rect class="box" x="726" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="750" y="495">协</tspan><tspan x="750" y="515">助</tspan><tspan x="750" y="535">服</tspan><tspan x="750" y="555">药</tspan></text>
+<text class="sub-text"><tspan x="750" y="495">配</tspan><tspan x="750" y="515">送</tspan><tspan x="750" y="535">分</tspan><tspan x="750" y="555">配</tspan></text>
 <line class="line" x1="812" y1="345" x2="812" y2="390"/>
 <rect class="box" x="788" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="812" y="495">用</tspan><tspan x="812" y="515">药</tspan><tspan x="812" y="535">核</tspan><tspan x="812" y="555">销</tspan></text>
+<text class="sub-text"><tspan x="812" y="495">签</tspan><tspan x="812" y="515">收</tspan><tspan x="812" y="535">确</tspan><tspan x="812" y="555">认</tspan></text>
 <line class="line" x1="958" y1="105" x2="958" y2="138"/>
 <rect class="box" x="931" y="138" width="54" height="160"/>
-<text class="mod-text"><tspan x="958" y="191">事</tspan><tspan x="958" y="213">故</tspan><tspan x="958" y="235">存</tspan><tspan x="958" y="257">证</tspan></text>
+<text class="mod-text"><tspan x="958" y="191">后</tspan><tspan x="958" y="213">台</tspan><tspan x="958" y="235">管</tspan><tspan x="958" y="257">理</tspan></text>
 <line class="line" x1="958" y1="298" x2="958" y2="345"/>
 <line class="line" x1="896" y1="345" x2="1020" y2="345"/>
 <line class="line" x1="896" y1="345" x2="896" y2="390"/>
 <rect class="box" x="872" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="896" y="495">快</tspan><tspan x="896" y="515">照</tspan><tspan x="896" y="535">冻</tspan><tspan x="896" y="555">结</tspan></text>
+<text class="sub-text"><tspan x="896" y="495">审</tspan><tspan x="896" y="515">核</tspan><tspan x="896" y="535">下</tspan><tspan x="896" y="555">架</tspan></text>
 <line class="line" x1="958" y1="345" x2="958" y2="390"/>
 <rect class="box" x="934" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="958" y="495">哈</tspan><tspan x="958" y="515">希</tspan><tspan x="958" y="535">固</tspan><tspan x="958" y="555">化</tspan></text>
+<text class="sub-text"><tspan x="958" y="495">纠</tspan><tspan x="958" y="515">纷</tspan><tspan x="958" y="535">处</tspan><tspan x="958" y="555">理</tspan></text>
 <line class="line" x1="1020" y1="345" x2="1020" y2="390"/>
 <rect class="box" x="996" y="390" width="48" height="260"/>
-<text class="sub-text"><tspan x="1020" y="495">报</tspan><tspan x="1020" y="515">表</tspan><tspan x="1020" y="535">导</tspan><tspan x="1020" y="555">出</tspan></text>
+<text class="sub-text"><tspan x="1020" y="495">数</tspan><tspan x="1020" y="515">据</tspan><tspan x="1020" y="535">统</tspan><tspan x="1020" y="555">计</tspan></text>
 </svg>
