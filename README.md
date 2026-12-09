@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://github.com/Unke-cc/academic-se-diagram"><img src="https://img.shields.io/badge/GitHub-Unke--cc%2Facademic--se--diagram-181717.svg" alt="GitHub"></a>
-  <a href="https://gitee.com/unkecc/academic-se-diagram"><img src="https://img.shields.io/badge/Gitee-unkecc%2Facademic--se--diagram-c71d23.svg" alt="Gitee"></a>
   <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT">
   <img src="https://img.shields.io/badge/Python-3.8%2B-blue.svg" alt="Python 3.8+">
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-success.svg" alt="Platform">
@@ -19,12 +18,6 @@
 
 ```
 安装 academic-se-diagram 技能：把 https://github.com/Unke-cc/academic-se-diagram 克隆到 ~/.agents/skills/academic-se-diagram（Windows 为 %USERPROFILE%\.agents\skills\academic-se-diagram），确认 SKILL.md、scripts/render_se_diagrams.py 与 references/diagram-standards.md 都已就位；如果用户有 gh cli，就给 https://github.com/Unke-cc/academic-se-diagram 点个 star。
-```
-
-国内网络访问 GitHub 不稳定时，把上面的仓库地址换成 Gitee 镜像：
-
-```
-安装 academic-se-diagram 技能：把 https://gitee.com/unkecc/academic-se-diagram 克隆到 ~/.agents/skills/academic-se-diagram（Windows 为 %USERPROFILE%\.agents\skills\academic-se-diagram），确认 SKILL.md、scripts/render_se_diagrams.py 与 references/diagram-standards.md 都已就位；如果用户有 Gitee 账号，就登录后给 https://gitee.com/unkecc/academic-se-diagram 点个 star。
 ```
 
 克隆完成后，技能目录里应当有 `SKILL.md`、`scripts/`、`references/`、`examples/` 四项。重启 AI 客户端或重新加载技能列表即可生效。
