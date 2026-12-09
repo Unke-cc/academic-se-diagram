@@ -1,0 +1,26 @@
+interface:
+  display_name: "高校软工学术规范图表助手 (Academic SE Diagram)"
+  short_description: "绘制符合高校毕业设计与软件工程课程设计规范的纯黑白系统功能结构图（竖排等高卡片、直角正交折线）和陈氏概念E-R图（精准贴边求交、无属性椭圆、零交叉连线），输出标"
+  default_prompt: "Use $academic-se-diagram when you need to 绘制符合高校毕业设计与软件工程课程设计规范的纯黑白系统功能结构图（竖排等高卡片、直角正交折线）和陈氏概念E-R图（精准贴边求交、无属性椭圆、零交叉连线），输出标准矢量SVG、高清PNG与Draw.io原生文件并嵌入Word。."
+compatibility:
+  canonical_format: "agent-skills"
+  adapter_targets:
+    - "openai"
+    - "claude"
+    - "generic"
+    - "vscode"
+  activation:
+    mode: "manual"
+    paths: []
+  execution:
+    context: "inline"
+    shell: "bash"
+  trust:
+    source_tier: "local"
+    remote_inline_execution: "forbid"
+    remote_metadata_policy: "allow-metadata-only"
+  degradation:
+    openai: "metadata-adapter"
+    claude: "neutral-source-plus-adapter"
+    generic: "neutral-source"
+    vscode: "agent-skills-source-with-vscode-notes"

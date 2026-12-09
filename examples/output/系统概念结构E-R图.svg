@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 840" width="1200" height="840">
+<style>
+  text { font-family: "PingFang SC", "Heiti SC", "Microsoft YaHei", "SimHei", sans-serif; text-anchor: middle; dominant-baseline: central; }
+  .entity { fill: #FFFFFF; stroke: #000000; stroke-width: 2; }
+  .rel { fill: #FFFFFF; stroke: #000000; stroke-width: 2; }
+  .line { stroke: #000000; stroke-width: 1.8; fill: none; }
+  .ent-text { font-size: 16px; font-weight: bold; fill: #000000; }
+  .rel-text { font-size: 14px; font-weight: bold; fill: #000000; }
+  .card-text { font-size: 16px; font-weight: bold; fill: #000000; }
+</style>
+<rect width="1200" height="840" fill="#FFFFFF"/>
+<rect class="entity" x="125" y="132" width="150" height="56"/>
+<text class="ent-text" x="200" y="160">长者</text>
+<rect class="entity" x="520" y="132" width="160" height="56"/>
+<text class="ent-text" x="600" y="160">照护计划</text>
+<rect class="entity" x="925" y="132" width="150" height="56"/>
+<text class="ent-text" x="1000" y="160">护理员</text>
+<rect class="entity" x="125" y="672" width="150" height="56"/>
+<text class="ent-text" x="200" y="700">床位</text>
+<rect class="entity" x="520" y="672" width="160" height="56"/>
+<text class="ent-text" x="600" y="700">照护记录</text>
+<rect class="entity" x="920" y="672" width="160" height="56"/>
+<text class="ent-text" x="1000" y="700">体征数据</text>
+<polygon class="rel" points="400,126 462,160 400,194 338,160"/>
+<text class="rel-text" x="400" y="160">制定</text>
+<polygon class="rel" points="800,126 862,160 800,194 738,160"/>
+<text class="rel-text" x="800" y="160">负责</text>
+<polygon class="rel" points="200,396 262,430 200,464 138,430"/>
+<text class="rel-text" x="200" y="430">占用</text>
+<polygon class="rel" points="600,396 662,430 600,464 538,430"/>
+<text class="rel-text" x="600" y="430">执行</text>
+<polygon class="rel" points="1000,396 1062,430 1000,464 938,430"/>
+<text class="rel-text" x="1000" y="430">测量</text>
+<polygon class="rel" points="800,666 862,700 800,734 738,700"/>
+<text class="rel-text" x="800" y="700">采集</text>
+<line class="line" x1="275.0" y1="160.0" x2="338.0" y2="160.0"/>
+<text class="card-text" x="290.8" y="145.0">1</text>
+<line class="line" x1="520.0" y1="160.0" x2="462.0" y2="160.0"/>
+<text class="card-text" x="505.5" y="145.0">n</text>
+<line class="line" x1="680.0" y1="160.0" x2="738.0" y2="160.0"/>
+<text class="card-text" x="694.5" y="145.0">n</text>
+<line class="line" x1="925.0" y1="160.0" x2="862.0" y2="160.0"/>
+<text class="card-text" x="909.2" y="145.0">1</text>
+<line class="line" x1="200.0" y1="188.0" x2="200.0" y2="396.0"/>
+<text class="card-text" x="185.0" y="240.0">1</text>
+<line class="line" x1="200.0" y1="672.0" x2="200.0" y2="464.0"/>
+<text class="card-text" x="215.0" y="620.0">1</text>
+<line class="line" x1="600.0" y1="188.0" x2="600.0" y2="396.0"/>
+<text class="card-text" x="585.0" y="240.0">1</text>
+<line class="line" x1="600.0" y1="672.0" x2="600.0" y2="464.0"/>
+<text class="card-text" x="615.0" y="620.0">n</text>
+<line class="line" x1="1000.0" y1="188.0" x2="1000.0" y2="396.0"/>
+<text class="card-text" x="985.0" y="240.0">1</text>
+<line class="line" x1="1000.0" y1="672.0" x2="1000.0" y2="464.0"/>
+<text class="card-text" x="1015.0" y="620.0">n</text>
+<line class="line" x1="680.0" y1="700.0" x2="738.0" y2="700.0"/>
+<text class="card-text" x="694.5" y="685.0">n</text>
+<line class="line" x1="920.0" y1="700.0" x2="862.0" y2="700.0"/>
+<text class="card-text" x="905.5" y="685.0">1</text>
+</svg>
